@@ -1,0 +1,3 @@
+com\example\chat\model\User.class
+com\example\chat\model\Message.class
+com\example\chat\websocket\ChatEndpoint.class
